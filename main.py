@@ -1,3 +1,5 @@
+"""Write the single line group chat entry to entry.txt after validating its length."""
+
 from pathlib import Path
 
 LINE = "Everyone stop. Your moms just joined this chat, and they brought screenshots from 2019."
